@@ -15,33 +15,65 @@
 <body class="font-sans text-ink">
   <header class="site-header" id="home">
     <a class="brand" href="index.html" aria-label="Citra and Co home"><span class="brand-mark">C&amp;</span><span>CITRA<br>&amp; CO.</span></a>
-    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button><nav class="main-nav" aria-label="Main navigation"><a class="active" href="index.html">Home</a><a href="shop.html">Shop</a><a href="studio.html">Studio</a></nav><div class="header-actions"><a class="signin" href="#newsletter">Sign in</a><button class="bag" type="button" data-open-bag><span class="bag-dot"></span> Bag (<span data-bag-count>0</span>)</button></div>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button><nav class="main-nav" aria-label="Main navigation"><a class="active" href="index.html">Home</a><a href="shop.html">Shop</a><a href="#collections">Collections</a><a href="#journal">Journal</a><a href="#story">About</a><a href="studio.html">Studio</a></nav><div class="header-actions"><a class="signin" href="studio.html#booking">Book a visit</a><button class="bag" type="button" data-open-bag><span class="bag-dot"></span> Bag (<span data-bag-count>0</span>)</button></div>
   </header>
 
-  <main>
+  <main class="home-page">
     <section class="page-title section-wrap">
       <h1>SUNLIT OBJECTS <span class="title-amp">&amp;</span> ELEMENTS<br><span>FOR CALM HOMES</span></h1>
     </section>
 
     <section class="hero section-wrap" id="signature">
       <div class="hero-copy">
-        <p class="intro-copy"><span data-greeting>Good day.</span> Handmade ceramics, dried botanicals and warm citrus tones — curated pieces that bring the slow glow of a late afternoon into every room.</p>
-        <p class="eyebrow">NEW SEASON · AUTUMN EDIT 2026</p>
+        <p class="intro-copy">Handmade ceramics, dried botanicals and warm citrus tones — curated pieces that bring the slow glow of a late afternoon into every room.</p>
+        <p class="eyebrow"><span data-greeting>Good day</span> · AUTUMN EDIT 2026</p>
         <h2>OUR SIGNATURE COLLECTION</h2>
-        <div class="finish-dots" aria-label="Choose a finish"><button type="button" data-hero-finish="Peach" aria-label="Peach finish">●</button><button type="button" data-hero-finish="Chalk" aria-label="Chalk finish">●</button><button type="button" data-hero-finish="Olive" aria-label="Olive finish">●</button><span data-finish-label>Peach finish</span></div>
+        <div class="finish-dots" aria-label="Choose a finish"><button type="button" data-hero-finish="Peach" aria-label="Peach finish" class="selected">●</button><button type="button" data-hero-finish="Chalk" aria-label="Chalk finish">●</button><button type="button" data-hero-finish="Olive" aria-label="Olive finish">●</button><span data-finish-label>Citrus glaze · 3 finishes</span></div>
         <p class="body-copy">Each vessel is thrown by hand in small batches, glazed in soft mineral whites and peach clay. Pair them with seasonal stems for an effortless still life.</p>
         <a class="button button-orange" href="#collections">Shop now</a>
       </div>
-      <div class="hero-art" aria-label="Sunlit ceramics and citrus arranged on a shelf">
-        <div class="plant plant-one"><i></i><i></i><i></i><i></i><i></i><b></b></div>
-        <div class="round-vase"></div><div class="tall-vase"><i></i><i></i></div>
-        <div class="shelf"></div><div class="fruit fruit-one"></div><div class="fruit fruit-two"></div><div class="fruit fruit-three"></div><div class="small-pot"></div>
+      <div class="hero-art">
+        <svg class="hero-still-life" viewBox="0 0 475 300" role="img" aria-label="Handmade ceramics, leafy stems, dried wheat and citrus on a shelf">
+<defs>
+  <radialGradient id="hero-ceramic" cx="34%" cy="24%"><stop stop-color="#fff"/><stop offset=".72" stop-color="#f8f7f5"/><stop offset="1" stop-color="#d8d5d1"/></radialGradient>
+  <linearGradient id="hero-peach" x2="1"><stop stop-color="#efad91"/><stop offset=".55" stop-color="#f8c9ad"/><stop offset="1" stop-color="#e7a788"/></linearGradient>
+  <radialGradient id="hero-orange" cx="32%" cy="25%"><stop stop-color="#ffc66c"/><stop offset=".58" stop-color="#f78319"/><stop offset="1" stop-color="#d95c0e"/></radialGradient>
+  <filter id="hero-shadow" x="-.4" y="-.5" width="1.8" height="2"><feGaussianBlur stdDeviation="6"/></filter>
+  <clipPath id="hero-wedge"><path d="M398 248 Q428 244 466 233 L457 251 Q431 263 405 253Z"/></clipPath>
+</defs>
+<rect width="475" height="300" fill="#f1eee9"/>
+<ellipse cx="138" cy="277" rx="67" ry="9" fill="#918a82" opacity=".22" filter="url(#hero-shadow)"/>
+<ellipse cx="355" cy="237" rx="85" ry="7" fill="#918a82" opacity=".2" filter="url(#hero-shadow)"/>
+<g fill="none" stroke="#718451" stroke-width="2.5" stroke-linecap="round">
+  <path d="M137 166 Q121 110 111 58"/><path d="M139 166 Q137 94 137 42"/><path d="M142 166 Q169 101 190 57"/><path d="M135 166 Q111 121 87 91"/>
+</g>
+<g fill="#748a55">
+  <ellipse cx="117" cy="70" rx="13" ry="5" transform="rotate(35 117 70)"/><ellipse cx="124" cy="102" rx="14" ry="5" transform="rotate(-28 124 102)"/>
+  <ellipse cx="135" cy="47" rx="13" ry="5" transform="rotate(-48 135 47)"/><ellipse cx="151" cy="75" rx="14" ry="5" transform="rotate(34 151 75)"/>
+  <ellipse cx="165" cy="109" rx="14" ry="5" transform="rotate(-32 165 109)"/><ellipse cx="183" cy="75" rx="14" ry="5" transform="rotate(-38 183 75)"/>
+  <ellipse cx="98" cy="114" rx="13" ry="5" transform="rotate(28 98 114)"/><ellipse cx="139" cy="48" rx="13" ry="5" transform="rotate(55 139 33)"/>
+</g>
+<path d="M102 164 Q102 162 126 159 Q151 155 167 160 Q178 162 178 165 L190 246 Q188 267 138 279 Q88 267 86 246Z" fill="url(#hero-ceramic)"/>
+<ellipse cx="139" cy="165" rx="37" ry="8" fill="#f5f3f0" opacity=".7"/>
+<rect x="293" y="218" width="137" height="8" rx="1" fill="#edc1a4"/><ellipse cx="361" cy="228" rx="69" ry="4" fill="#b8917455"/>
+<g fill="none" stroke="#718451" stroke-width="2.2" stroke-linecap="round"><path d="M357 133 Q348 93 333 61"/><path d="M362 133 Q372 87 386 71"/></g>
+<g fill="#748a55"><ellipse cx="341" cy="80" rx="11" ry="4" transform="rotate(30 341 80)"/><ellipse cx="365" cy="97" rx="12" ry="4" transform="rotate(-30 365 97)"/><ellipse cx="380" cy="84" rx="11" ry="4" transform="rotate(-45 380 84)"/></g>
+<g stroke="#b99a69" stroke-width="1.5" fill="#d9bd8d">
+  <path d="M345 142 Q336 91 316 53" fill="none"/><path d="M356 141 Q352 86 347 53" fill="none"/>
+  <ellipse cx="316" cy="60" rx="4" ry="8"/><ellipse cx="320" cy="71" rx="4" ry="8"/><ellipse cx="324" cy="82" rx="4" ry="8"/><ellipse cx="328" cy="93" rx="4" ry="8"/><ellipse cx="332" cy="104" rx="4" ry="8"/>
+  <ellipse cx="347" cy="59" rx="4" ry="8"/><ellipse cx="348" cy="71" rx="4" ry="8"/><ellipse cx="349" cy="83" rx="4" ry="8"/><ellipse cx="350" cy="95" rx="4" ry="8"/><ellipse cx="351" cy="107" rx="4" ry="8"/>
+</g>
+<rect class="hero-tall-vase" x="334" y="132" width="53" height="86" rx="10" fill="url(#hero-peach)"/><ellipse cx="360.5" cy="133" rx="26.5" ry="5.5" fill="#e9a88a"/>
+<circle cx="237" cy="263" r="22" fill="url(#hero-orange)"/><circle cx="272" cy="262" r="21" fill="url(#hero-orange)"/><circle cx="50" cy="286" r="10" fill="url(#hero-orange)"/>
+<path d="M398 248 Q428 244 466 233 L457 251 Q431 263 405 253Z" fill="#f58a27"/><g clip-path="url(#hero-wedge)" stroke="#fff0df" stroke-width="2"><path d="M432 248L405 253M432 248L416 260M432 248L430 262M432 248L444 259M432 248L459 247"/></g>
+<path d="M363 256 Q363 245 376 245 L393 245 Q402 248 402 257 L400 290 Q382 298 364 290Z" fill="url(#hero-peach)"/><ellipse cx="382.5" cy="256" rx="19.5" ry="5" fill="#e9a88a"/>
+</svg>
       </div>
     </section>
 
     <section class="proof-bar section-wrap" aria-label="Customer statistics and testimonial">
       <div class="stats"><div><strong data-count="12000">0</strong><small>HAPPY HOMES</small></div><div><strong data-count="340">0</strong><small>HANDMADE PIECES</small></div></div>
-      <div class="quote-panel"><span class="quote-mark">“</span><blockquote>“The peach vase changed the whole mood of our living room. It feels like golden hour all day long.”</blockquote><p>— AMARA L., COLOMBO</p><div class="quote-arrows"><button type="button" data-quote-prev aria-label="Previous quote">←</button><button type="button" data-quote-next aria-label="Next quote">→</button></div></div>
+      <div class="quote-panel"><span class="quote-mark">“</span><blockquote>“Beautifully wrapped, and the dried orange peel in the box smelled amazing. A gift that felt like a hug.”</blockquote><p>— NIMAL P., GALLE</p><div class="quote-arrows"><button type="button" data-quote-prev aria-label="Previous quote">←</button><button type="button" data-quote-next aria-label="Next quote">→</button></div><div class="quote-dots" aria-label="Choose a testimonial"><button type="button" data-quote-dot="0" aria-label="Testimonial 1" class="selected"></button><button type="button" data-quote-dot="1" aria-label="Testimonial 2"></button><button type="button" data-quote-dot="2" aria-label="Testimonial 3"></button><button type="button" data-quote-dot="3" aria-label="Testimonial 4"></button></div></div>
     </section>
 
     <section class="collections section-wrap" id="collections">
@@ -76,7 +108,7 @@
     </section>
   </main>
 
-  <aside class="bag-backdrop" data-bag-backdrop></aside><section class="bag-drawer" aria-label="Shopping bag" aria-hidden="true"><div class="drawer-head"><h2>Your bag</h2><button type="button" data-close-bag aria-label="Close bag">×</button></div><div data-bag-items></div><div class="shipping-progress"><p data-shipping-message></p><div><span data-shipping-bar></span></div></div><div class="drawer-total">Subtotal <strong data-bag-total>$0.00</strong></div><button type="button" data-checkout class="checkout">Checkout</button></section><div class="toast" role="status" data-toast></div><button class="back-top" type="button" data-back-top aria-label="Back to top">↑</button><footer class="site-footer"><span>© <span data-year></span> CITRA &amp; CO. — HANDMADE WITH WARMTH</span><nav aria-label="Footer links"><a href="#home">Instagram</a><a href="#home">Pinterest</a><a href="#home">Privacy</a></nav></footer>
+  <aside class="bag-backdrop" data-bag-backdrop></aside><section class="bag-drawer" aria-label="Shopping bag" aria-hidden="true"><div class="drawer-head"><h2>Your bag</h2><button type="button" data-close-bag aria-label="Close bag">×</button></div><div data-bag-items></div><div class="shipping-progress"><p data-shipping-message></p><div><span data-shipping-bar></span></div></div><div class="drawer-total">Subtotal <strong data-bag-total>$0.00</strong></div><button type="button" data-checkout class="checkout">Checkout</button><button type="button" data-close-bag class="continue-shopping">Continue shopping</button></section><div class="toast" role="status" data-toast></div><button class="back-top" type="button" data-back-top aria-label="Back to top">↑</button><footer class="site-footer"><span>© <span data-year></span> CITRA &amp; CO. — HANDMADE WITH WARMTH</span><nav aria-label="Footer links"><a href="#home">Instagram</a><a href="#home">Pinterest</a><a href="#home">Privacy</a></nav></footer>
 <script src="app.js" defer></script>
 </body>
 </html> 
